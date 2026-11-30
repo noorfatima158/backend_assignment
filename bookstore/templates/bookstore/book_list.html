@@ -1,0 +1,17 @@
+<h1>Bookstore</h1>
+
+<h2>All Books</h2>
+
+{% for book in books %}
+    <h3>{{ book.title }}</h3>
+    <p>Author: {{ book.author }}</p>
+    <p>Price: {{ book.price }}</p>
+
+    <a href="{% url 'book_detail' book.id %}">View Details</a>
+    <a href="{% url 'book_update' book.id %}">Update</a>
+    <a href="{% url 'book_delete' book.id %}">Delete</a>
+
+    <hr>
+{% empty %}
+    <p>No books available.</p>
+{% endfor %}

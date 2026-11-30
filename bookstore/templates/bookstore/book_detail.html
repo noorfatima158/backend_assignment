@@ -1,0 +1,9 @@
+<h1>Book Details</h1>
+
+<h2>{{ book.title }}</h2>
+
+<p>Author: {{ book.author }}</p>
+<p>Price: {{ book.price }}</p>
+<p>Description: {{ book.description }}</p>
+
+<a href="{% url 'book_list' %}">Back to Books</a>
